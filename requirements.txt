@@ -1,0 +1,8 @@
+# Multi-Agent Orchestration Framework
+pyautogen>=0.2.34
+
+# Environment Variables Management
+python-dotenv>=1.0.1
+
+# Data Validation (Best practice for modern Python apps)
+pydantic>=2.8.2
